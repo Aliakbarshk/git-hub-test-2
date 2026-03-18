@@ -1,0 +1,72 @@
+{
+  "name": "Simple Test API",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "test-api",
+        "options": {}
+      },
+      "id": "ae8bca13-8fc5-4440-9a0a-2e1313d7630b",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        -304,
+        16
+      ],
+      "webhookId": "test-api"
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "message",
+              "value": "Hello from n8n 🚀"
+            }
+          ],
+          "number": [
+            {
+              "name": "status",
+              "value": 200
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "efb10f55-f1c4-4323-95f3-e73eafdcdba9",
+      "name": "Set Response",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [
+        -64,
+        16
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Set Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "2e11f137-5892-4d41-8075-57cf3c7a4434",
+  "meta": {
+    "instanceId": "2ee841f92169492b9332b357265755a39bfb99e352b1cbaba5ba28a2cc795587"
+  },
+  "id": "dFOgo8t6W7RXmFWH",
+  "tags": []
+}
